@@ -6,4 +6,5 @@
   <a href="https://geckosolutions.com.br"><img src="assets/botao-site.svg" height="46" alt="geckosolutions.com.br"></a>
   <a href="mailto:william.lopes@geckosolutions.com.br"><img src="assets/botao-email.svg" height="46" alt="Enviar e-mail"></a>
   <a href="https://www.linkedin.com/in/eng-william-lopes/"><img src="assets/botao-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/geckomomentos"><img src="assets/botao-instagram.svg" height="46" alt="Instagram"></a>
 </p>
